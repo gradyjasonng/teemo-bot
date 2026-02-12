@@ -1,0 +1,25 @@
+{
+  "name": "wild-rift-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc && node dist/index.js",
+    "dev": "tsx watch src/index.ts --env-file .env",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/node-telegram-bot-api": "^0.64.13",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@types/node-cron": "^3.0.11",
+    "dotenv": "^17.2.4",
+    "node-cron": "^4.2.1",
+    "node-telegram-bot-api": "^0.67.0",
+    "tsx": "^4.21.0"
+  }
+}
